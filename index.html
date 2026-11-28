@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Calculator</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-dark d-flex justify-content-center align-items-start min vh-100">
+
+    <!-- <div class="bg-secondary-subtle p-4 rounded shadow text-center" style="width: 100%; max-width: 450px;"> -->
+        <div class="calculator bg-secondary-subtle p-4 rounded shadow text-center">
+        
+        <h2 class="fw-normal mb-4 text-dark">Loan Calculator</h2>
+        
+        <form id="loan-form">
+            
+            <div class="input-group mb-3">
+                <span class="input-group-text bg-body-secondary text-secondary border-end-0">$</span>
+                <input type="number" id="amount" class="form-control bg-body-secondary border-start-0" placeholder="Loan Amount" required>
+            
+            </div>
+
+            <div class="input-group mb-3">
+                <span class="input-group-text bg-body-secondary text-secondary border-end-0">%</span>
+                <input type="number" step="0.01" id="interest" class="form-control bg-body-secondary border-start-0" placeholder="Interest" required>
+            </div>
+            
+          
+           
+            <div class="input-group mb-4">
+                <input type="number" id="years" class="form-control bg-body-secondary rounded" placeholder="Years to Pay" required>
+             
+            </div>
+
+            <div class="mb-4">
+                <button type="submit" class="btn btn-dark w-100 py-2 text-lowercase">calculate</button>
+            </div>
+
+        </form>
+
+         <div id="loading" class="my-4">
+              <div class="spinner-border text-dark" role="status">
+                <span class="visually-hidden">Loading...</span>
+              </div>
+                 <p class="mt-2 text-secondary">Calculating...</p>
+         </div>
+         
+        <div id="results">
+            <h5 class="text-secondary fw-normal mb-3">Results</h5>
+            
+            <div class="mb-3">
+                    Monthly Payment
+                <input type="text" id="monthlyPayment" class="form-control bg-body-tertiary text-muted" placeholder="Monthly Payment" disabled>
+             
+            </div>
+
+            <div class="mb-3">
+               Total Amount
+                <input type="text" id="totalAmount" class="form-control bg-body-tertiary text-muted" placeholder="Total Amount" disabled>
+                
+            </div>
+            
+
+            <div class="mb-2">
+                Total Interest
+                <input type="text" id="totalInterest" class="form-control bg-body-tertiary text-muted" placeholder="Total Interest" disabled>
+                
+            
+            </div>
+        </div>
+    </div>
+<script src="./App.js"></script>
+</body>
+
+
+</html>
